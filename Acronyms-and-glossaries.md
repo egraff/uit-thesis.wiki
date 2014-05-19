@@ -1,0 +1,1 @@
+Read http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/glossaries/glossariesbegin.pdf
