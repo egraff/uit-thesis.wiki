@@ -1,4 +1,3 @@
-
 Examples of booktabs/tabularx
 
 ```latex
@@ -8,17 +7,16 @@ Examples of booktabs/tabularx
 \usepackage{tabularx}
 
 \newcolumntype{Y}{>{\centering\arraybackslash}X}
-\newcommand{\heading}[1]{\multicolumn{1}{c}{#1}}
 
 \begin{document}
 
 \begin{table}[htbp]
   \centering
-  \begin{tabularx}{0.90\textwidth}{c *{6}{Y}}
+  \begin{tabularx}{\textwidth}{c *{6}{Y}}
     \toprule
-    \heading{} & \multicolumn{3}{c}{Power Savings} & \multicolumn{3}{c}{Added Completion Time}\tabularnewline
+    \multicolumn{1}{c}{} & \multicolumn{3}{c}{Power Savings} & \multicolumn{3}{c}{Added Completion Time}\tabularnewline
     \cmidrule(lr){2-4} \cmidrule(lr){5-7}
-    \heading{Workload} & A & B & C & A & B & C \tabularnewline
+    \multicolumn{1}{c}{Workload} & A & B & C & A & B & C \tabularnewline
     \midrule
      Normal & $16.6\%$ & $15.6\%$ & $15.9\%$ & $2.0\%$ & $5.1\%$ & $4.2\%$ \tabularnewline
     \bottomrule
