@@ -1,0 +1,1 @@
+The uit-thesis template supports the use of UTF-8 characters in your tex source files. If you still have problems compiling documents containing special characters, make sure your text editor is configured to save the tex source files as UTF-8. You could also try adding ```%!TEX encoding = UTF-8 Unicode``` at the top of your source files.
