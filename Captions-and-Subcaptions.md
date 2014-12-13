@@ -1,0 +1,1 @@
+The uit-thesis document class uses the ```caption``` and ```subcaption``` packages. For a tutorial on how to use the functionality provided by these packages, see [http://www.peteryu.ca/tutorials/publishing/latex_captions](http://www.peteryu.ca/tutorials/publishing/latex_captions).
