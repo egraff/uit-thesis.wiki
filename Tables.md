@@ -11,6 +11,11 @@ Examples of booktabs/tabularx
 \begin{document}
 
 \begin{table}[htbp]
+  \caption[Summary of performance of Share Algorithm with different configurations.]{%
+    Summary of AB workload trace generation. Config A corresponds to weighing latency
+    and wasted power 2:1. Config B weighs the two equally, while C has a weighting ratio
+    of 1:2. Percentages are calulated using means, and are relative to using no PM.}
+  \label{table:someLabel}
   \centering
   \begin{tabularx}{\textwidth}{c *{6}{Y}}
     \toprule
@@ -21,11 +26,6 @@ Examples of booktabs/tabularx
      Normal & $16.6\%$ & $15.6\%$ & $15.9\%$ & $2.0\%$ & $5.1\%$ & $4.2\%$ \tabularnewline
     \bottomrule
   \end{tabularx}
-  \caption[Summary of performance of Share Algorithm with different configurations.]{%
-    Summary of AB workload trace generation. Config A corresponds to weighing latency
-    and wasted power 2:1. Config B weighs the two equally, while C has a weighting ratio
-    of 1:2. Percentages are calulated using means, and are relative to using no PM.}
-  \label{table:someLabel}
 \end{table}
 
 \end{document}
