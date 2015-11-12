@@ -1,6 +1,6 @@
 Read about the [glossaries package](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/glossaries/glossariesbegin.pdf). 
 
-# Example (
+# Example
 In your preample add `\makeglossaries` and your acronyms, and `\printacronyms` in the frontmatter: 
 
 ```
