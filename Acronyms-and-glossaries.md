@@ -19,3 +19,11 @@ In your preample add `\makeglossaries` and your acronyms, and `\printacronyms` i
 \mainmatter
 ...
 ```
+
+Remember that you also need to run the `makeglossaries` command (or a similar index command, such as xindy) as part of your LaTeX build rules to be able to produce the List of Abbreviations. Alternatively, you can add the following at the top of your main LaTeX file:
+
+```
+\immediate\write18{makeglossaries -q "\jobname"}
+```
+
+For this to work, however, you need to make sure you run `pdflatex` with the `-shell-escape` (sometimes known as `-enable-write18`) flag. 
